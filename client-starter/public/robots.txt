@@ -1,0 +1,5 @@
+# Robots.txt for Northmark Studios client projects
+User-agent: *
+Allow: /
+
+Sitemap: https://client-domain.com/sitemap.xml
